@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #FFCOCB;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    background: beige;
+    color: black;
+    padding: 20px 10px;
+}
+
+.profile {
+    margin-bottom: 10px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    border: 3px solid white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    background: deepskyblue;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #003366;
+}
+
+main {
+    padding: 30px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #004080;
+}
+
+.schools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.school {
+    background: beige;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#hobbies ul {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    list-style: square inside;
+}
+
+#work p {
+    max-width: 700px;
+    margin: 0 auto;
+    background: beige;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: deepskyblue;
+    color: black;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
